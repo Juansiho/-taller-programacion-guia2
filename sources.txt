@@ -1,0 +1,13 @@
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\benchmark\BenchmarkRunner.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\benchmark\Q1Demo.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\estructuras\EmptyStructureException.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\estructuras\MyBST.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\estructuras\MyLinkedList.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\estructuras\MyQueue.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\estructuras\MyStack.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\integracion\Conversacion.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\src\integracion\DemoIntegracion.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\test\estructuras\MyBSTTest.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\test\estructuras\MyLinkedListTest.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\test\estructuras\MyQueueTest.java
+C:\Users\Cirbiblio1961\Downloads\codigo-fuente-guia2\test\estructuras\MyStackTest.java
