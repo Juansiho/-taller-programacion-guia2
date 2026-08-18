@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Descargar JUnit 5 (console standalone) y AssertJ
+        run: |
+          mkdir -p libs
+          curl -sL -o libs/junit-platform-console-standalone-1.10.2.jar https://repo1.maven.org/maven2/org/junit/platform/junit-platform-console-standalone/1.10.2/junit-platform-console-standalone-1.10.2.jar
+          curl -sL -o libs/assertj-core-3.25.3.jar https://repo1.maven.org/maven2/org/assertj/assertj-core/3.25.3/assertj-core-3.25.3.jar
+
+      - name: Compilar codigo fuente y pruebas
+        run: |
+          mkdir -p out
+          find src test -name "*.java" > sources.txt
+          javac -cp "libs/junit-platform-console-standalone-1.10.2.jar:libs/assertj-core-3.25.3.jar" -d out @sources.txt
+
+      - name: Correr las 24 pruebas JUnit
+        run: |
+          java -jar libs/junit-platform-console-standalone-1.10.2.jar \
+            --class-path "out:libs/assertj-core-3.25.3.jar" \
+            --scan-class-path out \
+            --details=tree
